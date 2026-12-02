@@ -76,3 +76,21 @@ November:
         If this card is Link Summoned: You can add 1 "Red-Eyes Infernal Domain" from your Deck to your hand. 
         You can banish this card from your GY; Special Summon 1 "Red-Eyes Black Dragon" from your Deck, GY, or banishment. 
         You can only use this effect of "Abyssal Black Dragon" once per turn.
+
+December:
+
+    12/1/2026 - Updated PREJ - Erratas and Fixes:
+    "Fighting Flame Manipulator"
+    - Removed first destruction avoidance effect
+    - Removed SP part of first effect since it didn't do much
+    "Masaki, the Renowned Blind Ronin"
+    - Removed the self protection
+    - Removed the banishment search
+    "Old Swordmaster of the Flame"
+    - Added the forgotten c:EnableReviveLimit() into the script, fixing it's Summoning restrictions
+    - Added contact fusion effect
+    - Nerfed Summoning accessibility by adding the following effect: "Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) by Tributing the above monsters."
+    - Made an errata version alongside the original with the changes being:
+       - Changed destruction effect to only burn for half the destroyed monster's original ATK
+       - Removed chaining burn effect
+       - Removed float effect
